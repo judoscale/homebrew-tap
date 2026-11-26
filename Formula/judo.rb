@@ -5,13 +5,13 @@
 class Judo < Formula
   desc "Official command line client for Judoscale"
   homepage "https://judoscale.com"
-  version "0.0.5"
+  version "0.0.6"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/judoscale/judoscale-cli/releases/download/v0.0.5/judo_0.0.5_darwin_amd64.tar.gz"
-      sha256 "d168fc7155268a820dc892a8ad6963c3b045a07d5662f8f16150bedbc5ac33db"
+      url "https://github.com/judoscale/judoscale-cli/releases/download/v0.0.6/judo_0.0.6_darwin_amd64.tar.gz"
+      sha256 "6400e8e25852fa2802e979b187f83fc4e0d8cd6879015b0a98ea1cbaaa3cbb0a"
 
       define_method(:install) do
         bin.install "judo"
@@ -19,8 +19,8 @@ class Judo < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/judoscale/judoscale-cli/releases/download/v0.0.5/judo_0.0.5_darwin_arm64.tar.gz"
-      sha256 "c2ee8c3105bc50d50ffc747294ece5a27549a9b127d297d8f7ed85326f51ed68"
+      url "https://github.com/judoscale/judoscale-cli/releases/download/v0.0.6/judo_0.0.6_darwin_arm64.tar.gz"
+      sha256 "ec579daabb76d18c1fde774a1a2d9580964c81821151e0df14b7b121fce4369f"
 
       define_method(:install) do
         bin.install "judo"
@@ -31,16 +31,16 @@ class Judo < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/judoscale/judoscale-cli/releases/download/v0.0.5/judo_0.0.5_linux_amd64.tar.gz"
-      sha256 "f156051de2781953b544c4bc3e18be60bb892af5f604592b55ebba39b437a76e"
+      url "https://github.com/judoscale/judoscale-cli/releases/download/v0.0.6/judo_0.0.6_linux_amd64.tar.gz"
+      sha256 "b81894e0cb39e84b8f10ac10232483aa1148b78966666ea7d6435c2663807d30"
       define_method(:install) do
         bin.install "judo"
         bin.install_symlink "judo" => "judoscale"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/judoscale/judoscale-cli/releases/download/v0.0.5/judo_0.0.5_linux_arm64.tar.gz"
-      sha256 "d371bf52532c6de6619614b6ab5bfb6684a96695eaabedb6e4c7559beabe47de"
+      url "https://github.com/judoscale/judoscale-cli/releases/download/v0.0.6/judo_0.0.6_linux_arm64.tar.gz"
+      sha256 "3d5e88dea5d1c51c34a1916ba94f3a0306279f280f4acf8f06fffc53e0d04f24"
       define_method(:install) do
         bin.install "judo"
         bin.install_symlink "judo" => "judoscale"
